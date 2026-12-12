@@ -130,7 +130,7 @@ def test_base_repository_dunder_all_and_properties(
     assert base_mod.__all__ == sorted(base_mod.__all__)
 
     default_db = tmp_path / "default.db"
-    monkeypatch.setenv("GDA_DB_PATH", str(default_db))
+    monkeypatch.setenv("GEN_DESK_DB_PATH", str(default_db))
     mapper = DummyRecordMapper()
     default_repo = DummyRecordRepository(mapper=mapper)
     assert default_repo.table_name == "dummy_records"

@@ -52,10 +52,10 @@ def test_create_environment_database_end_to_end_and_reset(
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
         """
-[tool.gda]
+[tool.gen_desk]
 app_name = "GDA Test Provisioner"
 
-[tool.gda.environments.DEV]
+[tool.gen_desk.environments.DEV]
 db_name = "gda_dev.db"
 db_path = "data/db/gda_dev.db"
 timeout_seconds = 15.0
@@ -102,7 +102,7 @@ timeout_seconds = 15.0
     abs_target = (tmp_path / "abs_data" / "abs_dev.db").resolve()
     pyproject.write_text(
         f"""
-[tool.gda.environments.DEV]
+[tool.gen_desk.environments.DEV]
 db_path = "{abs_target.as_posix()}"
 timeout_seconds = 10.0
 """,
@@ -125,7 +125,7 @@ def test_create_environment_database_missing_environment_key(tmp_path: Path) -> 
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
         """
-[tool.gda.environments.TEST]
+[tool.gen_desk.environments.TEST]
 db_path = "data/db/test.db"
 """,
         encoding="utf-8",

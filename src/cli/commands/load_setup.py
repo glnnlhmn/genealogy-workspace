@@ -63,10 +63,10 @@ class SetupLoader(IntrospectableMixin):
         with open(self.pyproject_path, "rb") as fh:
             pyproject = tomllib.load(fh)
 
-        env_table = pyproject.get("tool", {}).get("gda", {}).get("environments", {})
+        env_table = pyproject.get("tool", {}).get("gen_desk", {}).get("environments", {})
         if self.env_name not in env_table:
             raise KeyError(
-                f"Environment '{self.env_name}' not defined under [tool.gda.environments]"
+                f"Environment '{self.env_name}' not defined under [tool.gen_desk.environments]"
             )
 
         self._env_cfg = env_table[self.env_name]

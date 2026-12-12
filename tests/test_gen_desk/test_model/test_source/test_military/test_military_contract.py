@@ -224,7 +224,7 @@ def test_military_package_has_zero_upward_or_legacy_imports() -> None:
 def test_no_legacy_domain_paths_exist() -> None:
     """Verify no stray domain directories exist in source or test trees."""
     root = Path(__file__).resolve().parent.parent.parent.parent.parent
-    invalid_src = root / "src" / "gda" / "model" / "domain"
+    invalid_src = root / "src" / "gen_desk" / "model" / "domain"
     invalid_tests = root / "tests" / "test_gda" / "test_model" / "test_domain"
 
     assert not invalid_src.exists(), f"Found invalid source path: {invalid_src}"

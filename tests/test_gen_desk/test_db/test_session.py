@@ -92,7 +92,7 @@ def test_session_manager_custom_config_app_config_and_env_resolution(tmp_path: P
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
         """
-[tool.gda.environments.PROD]
+[tool.gen_desk.environments.PROD]
 db_name = "gda_prod.db"
 db_path = "data/db/gda_prod.db"
 timeout_seconds = 30.0

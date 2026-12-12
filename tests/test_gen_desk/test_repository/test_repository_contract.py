@@ -3,7 +3,7 @@
 Package facade and layer boundary contract tests for gda.repository.
 
 Operational Role:
-    1:1 verification suite for src/gda/repository/__init__.py. Validates that
+    1:1 verification suite for src/gen_desk/repository/__init__.py. Validates that
     __all__ is alphabetically sorted, every exported repository, collection,
     query helper, and exception resolves cleanly, and gda.repository enforces
     strict architectural layer boundaries.
@@ -21,7 +21,6 @@ import gen_desk.repository as repo_pkg
 __version__ = "1.0.1+build.1"
 
 FORBIDDEN_IMPORT_PREFIXES = (
-    "gen_desk",
     "cli",
     "system",
     "gen_desk.engine",
@@ -85,15 +84,15 @@ def test_repository_core_exports_identity() -> None:
 
 # ==============================================================================
 # GROUP 6: Integrity & Invariants
-# Note: AST import boundary enforcement across all src/gda/repository modules.
+# Note: AST import boundary enforcement across all src/gen_desk/repository modules.
 # ==============================================================================
 
 
 @pytest.mark.unit
 @pytest.mark.integrity
 def test_repository_layer_import_boundaries(workspace_root: Path) -> None:
-    """Verify no module in src/gda/repository imports higher-tier or UI packages."""
-    repo_root = workspace_root / "src" / "gda" / "repository"
+    """Verify no module in src/gen_desk/repository imports higher-tier or UI packages."""
+    repo_root = workspace_root / "src" / "gen_desk" / "repository"
     violations: list[str] = []
 
     for py_file in sorted(repo_root.rglob("*.py")):

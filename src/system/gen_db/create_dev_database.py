@@ -60,7 +60,7 @@ def create_environment_database(
 
     Raises:
         FileNotFoundError: If pyproject.toml does not exist in root_dir.
-        KeyError: If target environment is not configured under [tool.gda.environments].
+        KeyError: If target environment is not configured under [tool.gen_desk.environments].
     """
     root = Path(root_dir).resolve()
     pyproject_file = root / "pyproject.toml"
@@ -71,11 +71,11 @@ def create_environment_database(
     with open(pyproject_file, "rb") as fh:
         pyproject = tomllib.load(fh)
 
-    env_table = pyproject.get("tool", {}).get("gda", {}).get("environments", {})
+    env_table = pyproject.get("tool", {}).get("gen_desk", {}).get("environments", {})
     target_key = env_name.strip().upper()
 
     if target_key not in env_table:
-        raise KeyError(f"Environment '{target_key}' not defined under [tool.gda.environments]")
+        raise KeyError(f"Environment '{target_key}' not defined under [tool.gen_desk.environments]")
 
     app_cfg = AppConfig.for_environment(
         target_key,
