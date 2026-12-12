@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/individuals/README.md-->
-# Package Documentation (src/gda/entity/individuals)
+<!--Path: src/gen_desk/entity/individuals/README.md-->
+# Package Documentation (src/gen_desk/entity/individuals)
 
 ## Architectural Role
 Authoritative individual persona entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_individuals/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_individuals/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `IndividualError`, `IndividualNotFoundError`, `IndividualValidationErro
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: fa175c5ce4b74071 -->
+<!-- gdrm-hash: e9400234c2dc064e -->

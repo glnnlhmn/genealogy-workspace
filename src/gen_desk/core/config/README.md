@@ -1,12 +1,12 @@
-<!--Path: src/gda/core/config/README.md-->
-# Package Documentation (src/gda/core/config)
+<!--Path: src/gen_desk/core/config/README.md-->
+# Package Documentation (src/gen_desk/core/config)
 
 ## Architectural Role
 Public configuration interface for GDA Core components.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_core/test_config/`
+- **Verification Suite:** `tests/test_gen_desk/test_core/test_config/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -22,4 +22,4 @@ Exports: `AppConfig`, `DatabaseConfig`, `ImmutableBaseModel`, `LoggingConfig`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: a40a021333bb3634 -->
+<!-- gdrm-hash: 7d88dd0856176e00 -->

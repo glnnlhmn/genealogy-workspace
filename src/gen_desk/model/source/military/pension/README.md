@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/military/pension/README.md-->
-# Package Documentation (src/gda/model/source/military/pension)
+<!--Path: src/gen_desk/model/source/military/pension/README.md-->
+# Package Documentation (src/gen_desk/model/source/military/pension)
 
 ## Architectural Role
 Military pension applications, invalid disability claims, widow/dependent files,
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_military/test_pension/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_military/test_pension/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `BountyLandAct`, `BountyLandWarrantRecord`, `MilitaryPensionRecord`, `P
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 33a2652ece91e03c -->
+<!-- gdrm-hash: df3d6c99eb9764bf -->

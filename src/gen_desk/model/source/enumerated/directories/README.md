@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/enumerated/directories/README.md-->
-# Package Documentation (src/gda/model/source/enumerated/directories)
+<!--Path: src/gen_desk/model/source/enumerated/directories/README.md-->
+# Package Documentation (src/gen_desk/model/source/enumerated/directories)
 
 ## Architectural Role
 City, business, farmers', and civic/voter directory enumeration records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_enumerated/test_directories/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_enumerated/test_directories/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -20,4 +20,4 @@ Exports: `DirectoryEntry`, `DirectoryRollRecord`, `ResidentialStatus`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 01ae5dc1f2cd4c80 -->
+<!-- gdrm-hash: a828a730c9dba889 -->

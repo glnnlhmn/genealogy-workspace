@@ -1,12 +1,12 @@
-<!--Path: src/gda/engine/README.md-->
-# Package Documentation (src/gda/engine)
+<!--Path: src/gen_desk/engine/README.md-->
+# Package Documentation (src/gen_desk/engine)
 
 ## Architectural Role
 Kinship graph analysis, plausibility engines, and relationship resolvers.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_engine/`
+- **Verification Suite:** `tests/test_gen_desk/test_engine/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -27,4 +27,4 @@ Exports: `FactParticipantResolver`, `IndividualFamilyResolver`, `MediaXRefResolv
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 3e68cc6bcef1a605 -->
+<!-- gdrm-hash: 84ab7bf9cc0eb368 -->

@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/publications/README.md-->
-# Package Documentation (src/gda/model/source/publications)
+<!--Path: src/gen_desk/model/source/publications/README.md-->
+# Package Documentation (src/gen_desk/model/source/publications)
 
 ## Architectural Role
 Serial publications, newspaper clippings, periodicals, and published history models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_publications/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_publications/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -22,4 +22,4 @@ Exports: `NewspaperClipRecord`, `PeriodicalArticleRecord`, `Publication`, `Publi
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 80287bfe47cd434c -->
+<!-- gdrm-hash: ee13df350865f50e -->

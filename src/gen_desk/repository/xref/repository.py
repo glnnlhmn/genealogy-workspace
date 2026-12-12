@@ -1,6 +1,6 @@
 """Path: src/gen_desk/repository/xref/repository.py
 
-SQLite repositories for Cross-Reference (gda.model.xref) index models.
+SQLite repositories for Cross-Reference (gen_desk.model.xref) index models.
 
 Operational Role:
     Provides concrete SQLite repositories for all 9 derived XRef bridge tables

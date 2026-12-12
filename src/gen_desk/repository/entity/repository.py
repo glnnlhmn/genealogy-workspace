@@ -1,6 +1,6 @@
 """Path: src/gen_desk/repository/entity/repository.py
 
-SQLite repositories for the 6 core GDA entities (gda.model.entity).
+SQLite repositories for the 6 core GDA entities (gen_desk.model.entity).
 
 Operational Role:
     Provides concrete BaseSQLiteRepository implementations for Location, Site,

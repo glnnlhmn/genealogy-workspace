@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/README.md-->
-# Package Documentation (src/gda/model)
+<!--Path: src/gen_desk/model/README.md-->
+# Package Documentation (src/gen_desk/model)
 
 ## Architectural Role
 Authoritative five-pillar domain model suite for the Genealogy Digital Archive.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -21,4 +21,4 @@ Exports: `atom`, `base`, `entity`, `source`, `xref`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: fa105266dc5ec26b -->
+<!-- gdrm-hash: d1213e4947a026ef -->

@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/atom/README.md-->
-# Package Documentation (src/gda/model/atom)
+<!--Path: src/gen_desk/model/atom/README.md-->
+# Package Documentation (src/gen_desk/model/atom)
 
 ## Architectural Role
 Atomic identification, temporal, metric, and spatial primitives package.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_atom/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_atom/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -26,4 +26,4 @@ Exports: `AhnentafelNumber`, `ArchivalURN`, `AtomID`, `BirthYear`, `CemeteryPlot
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 37047e34c9ffdd83 -->
+<!-- gdrm-hash: 13d1e096db93978b -->

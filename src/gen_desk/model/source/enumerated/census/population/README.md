@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/enumerated/census/population/README.md-->
-# Package Documentation (src/gda/model/source/enumerated/census/population)
+<!--Path: src/gen_desk/model/source/enumerated/census/population/README.md-->
+# Package Documentation (src/gen_desk/model/source/enumerated/census/population)
 
 ## Architectural Role
 Decennial U.S. Federal Population Schedule models across historical eras (1790-1950).
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_enumerated/test_census/test_population/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_enumerated/test_census/test_population/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -28,4 +28,4 @@ Exports: `HouseholdTallyEntry`, `Population1850_1870Entry`, `Population1880Entry
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 59b7387a329ec560 -->
+<!-- gdrm-hash: 499cabf96cbf1d6f -->

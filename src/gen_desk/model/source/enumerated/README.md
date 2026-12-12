@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/enumerated/README.md-->
-# Package Documentation (src/gda/model/source/enumerated)
+<!--Path: src/gen_desk/model/source/enumerated/README.md-->
+# Package Documentation (src/gen_desk/model/source/enumerated)
 
 ## Architectural Role
 Enumerated and tabulated archival source records (census, tax, and directory schedules).
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_enumerated/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_enumerated/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -25,4 +25,4 @@ Exports: `AgriculturalScheduleEntry`, `AgriculturalScheduleRecord`, `AssessedPro
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 619c731e54cacf67 -->
+<!-- gdrm-hash: f9b946ab31263d0e -->

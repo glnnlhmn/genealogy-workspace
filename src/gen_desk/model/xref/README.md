@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/xref/README.md-->
-# Package Documentation (src/gda/model/xref)
+<!--Path: src/gen_desk/model/xref/README.md-->
+# Package Documentation (src/gen_desk/model/xref)
 
 ## Architectural Role
 Cross-reference bridge and derived index models for the GDA domain layer.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_xref/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_xref/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -28,4 +28,4 @@ Exports: `FactParticipantXRef`, `IndividualFamilyXRef`, `IndividualOrganizationX
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 1331e36fc0f4c438 -->
+<!-- gdrm-hash: 1f8dd4f5f0b99e3d -->

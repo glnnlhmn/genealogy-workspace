@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/orgs/README.md-->
-# Package Documentation (src/gda/model/source/orgs)
+<!--Path: src/gen_desk/model/source/orgs/README.md-->
+# Package Documentation (src/gen_desk/model/source/orgs)
 
 ## Architectural Role
 Organizational affiliation and enumerated membership roster source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_orgs/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_orgs/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `OrganizationMembershipRecord`, `OrganizationRosterEntry`, `Organizatio
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: f5343c831f7bac10 -->
+<!-- gdrm-hash: 2a88fa1b8543df9e -->

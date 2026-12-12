@@ -1,6 +1,6 @@
 """Path: src/gen_desk/entity/_lifecycle.py
 
-Shared graveyard lifecycle (tombstone / undelete) helpers for gda.entity managers.
+Shared graveyard lifecycle (tombstone / undelete) helpers for gen_desk.entity managers.
 
 Operational Role:
     Centralizes common pre-flight guards and atomic retirement/restoration

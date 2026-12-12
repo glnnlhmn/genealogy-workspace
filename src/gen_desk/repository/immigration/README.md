@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/immigration/README.md-->
-# Package Documentation (src/gda/repository/immigration)
+<!--Path: src/gen_desk/repository/immigration/README.md-->
+# Package Documentation (src/gen_desk/repository/immigration)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Immigration archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_immigration/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_immigration/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `ImmigrationManifestCollection`, `ImmigrationManifestRepository`, `Natu
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 0c36beee6669710e -->
+<!-- gdrm-hash: d84641b191eab859 -->

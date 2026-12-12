@@ -1,12 +1,12 @@
-<!--Path: src/gda/manager/README.md-->
-# Package Documentation (src/gda/manager)
+<!--Path: src/gen_desk/manager/README.md-->
+# Package Documentation (src/gen_desk/manager)
 
 ## Architectural Role
 Domain governance, reference resolution, and controlled vocabulary management.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_manager/`
+- **Verification Suite:** `tests/test_gen_desk/test_manager/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -18,4 +18,4 @@ Modules export public interfaces explicitly declared in `__all__`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: ad2ed219ab4feaf0 -->
+<!-- gdrm-hash: b09a4f8fabbec27f -->

@@ -1,6 +1,6 @@
 """Path: src/gen_desk/repository/xref/__init__.py
 
-SQLite repositories and in-memory collections for Cross-Reference (gda.model.xref)
+SQLite repositories and in-memory collections for Cross-Reference (gen_desk.model.xref)
 bridge and index models.
 """
 

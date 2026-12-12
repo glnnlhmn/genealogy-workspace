@@ -1,12 +1,12 @@
-<!--Path: src/gda/db/README.md-->
-# Package Documentation (src/gda/db)
+<!--Path: src/gen_desk/db/README.md-->
+# Package Documentation (src/gen_desk/db)
 
 ## Architectural Role
 Database persistence, schema migration, and entity mapping facade for GDA.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_db/`
+- **Verification Suite:** `tests/test_gen_desk/test_db/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -25,4 +25,4 @@ Exports: `BaseRowMapper`, `ConnectionTimeoutError`, `ConstraintViolationError`, 
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 256016a01dff6582 -->
+<!-- gdrm-hash: abbfdcd3765d20ef -->

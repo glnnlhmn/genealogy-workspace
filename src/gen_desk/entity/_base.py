@@ -1,6 +1,6 @@
 """Path: src/gen_desk/entity/_base.py
 
-Shared generic base collection and secondary-index helpers for gda.entity managers.
+Shared generic base collection and secondary-index helpers for gen_desk.entity managers.
 
 Operational Role:
     Provides BaseEntityCollection[TEntity, TID] encapsulating the canonical

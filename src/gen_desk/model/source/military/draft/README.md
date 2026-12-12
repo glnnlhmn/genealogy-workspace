@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/military/draft/README.md-->
-# Package Documentation (src/gda/model/source/military/draft)
+<!--Path: src/gen_desk/model/source/military/draft/README.md-->
+# Package Documentation (src/gen_desk/model/source/military/draft)
 
 ## Architectural Role
 Military draft registration, militia enrollment, and selective service records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_military/test_draft/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_military/test_draft/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -25,4 +25,4 @@ Exports: `CivilWarConscriptionAllegiance`, `CivilWarDraftRecord`, `CivilWarEnrol
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 3552da2cb020ef61 -->
+<!-- gdrm-hash: 3d5d19b3b0a9cef4 -->

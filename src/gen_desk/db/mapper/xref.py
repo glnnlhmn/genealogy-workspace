@@ -1,6 +1,6 @@
 """Path: src/gen_desk/db/mapper/xref.py
 
-Bidirectional SQLite row mappers for Cross-Reference (gda.model.xref) models.
+Bidirectional SQLite row mappers for Cross-Reference (gen_desk.model.xref) models.
 
 Operational Role:
     Maps all 9 immutable XRef index models to their relational SQLite tables

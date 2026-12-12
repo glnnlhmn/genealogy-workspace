@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/enumerated/census/README.md-->
-# Package Documentation (src/gda/model/source/enumerated/census)
+<!--Path: src/gen_desk/model/source/enumerated/census/README.md-->
+# Package Documentation (src/gen_desk/model/source/enumerated/census)
 
 ## Architectural Role
 Federal, state, and special census schedule source models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_enumerated/test_census/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_enumerated/test_census/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -24,4 +24,4 @@ Exports: `AgriculturalScheduleEntry`, `AgriculturalScheduleRecord`, `CensusLineE
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 1100f93204cd2d03 -->
+<!-- gdrm-hash: d4faa6a5c1f551bc -->

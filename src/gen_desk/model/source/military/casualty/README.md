@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/military/casualty/README.md-->
-# Package Documentation (src/gda/model/source/military/casualty)
+<!--Path: src/gen_desk/model/source/military/casualty/README.md-->
+# Package Documentation (src/gen_desk/model/source/military/casualty)
 
 ## Architectural Role
 Military casualty reports, combat actions, prisoner of war records, and burials.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_military/test_casualty/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_military/test_casualty/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `CasualtyCategory`, `CombatCasualtyRecord`, `IntermentCemeteryType`, `M
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: bb458b61b1548e27 -->
+<!-- gdrm-hash: 6ee09a667a77b30d -->

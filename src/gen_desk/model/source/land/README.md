@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/land/README.md-->
-# Package Documentation (src/gda/model/source/land)
+<!--Path: src/gen_desk/model/source/land/README.md-->
+# Package Documentation (src/gen_desk/model/source/land)
 
 ## Architectural Role
 Historical land deeds, conveyances, mortgages, patents, warrants, and survey models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_land/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_land/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `DeedParty`, `LandDeedRecord`, `LandGrantRecord`, `LandParcel`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 7d6046112e2dcb34 -->
+<!-- gdrm-hash: cd3121b061ab8d58 -->

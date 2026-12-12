@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/organizations/README.md-->
-# Package Documentation (src/gda/entity/organizations)
+<!--Path: src/gen_desk/entity/organizations/README.md-->
+# Package Documentation (src/gen_desk/entity/organizations)
 
 ## Architectural Role
 Authoritative voluntary association and institutional organization entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_organizations/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_organizations/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `OrganizationError`, `OrganizationHierarchyError`, `OrganizationNotFoun
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 55255da8f26e3d71 -->
+<!-- gdrm-hash: d1134587c242dbe3 -->

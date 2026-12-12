@@ -17,7 +17,7 @@ body:
     attributes:
       label: Target Area
       description: Files, directories, or config sections to clean up
-      placeholder: e.g., src/gda/, pyproject.toml, tests/
+      placeholder: e.g., src/gen_desk/, pyproject.toml, tests/
     validations:
       required: true
 

@@ -1,5 +1,5 @@
-<!--Path: src/gda/README.md-->
-# Genealogy Digital Archive Framework (src/gda)
+<!--Path: src/gen_desk/README.md-->
+# Genealogy Digital Archive Framework (src/gen_desk)
 
 ## Architectural Role
 Top-level shared domain framework uniting core primitives, controlled enumerations, atomic/Safe-Backup I/O, helper utilities, the five-pillar domain model suite, in-memory domain entity collection managers, and the SQLite analytical database layer.

@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/orgs/README.md-->
-# Package Documentation (src/gda/repository/orgs)
+<!--Path: src/gen_desk/repository/orgs/README.md-->
+# Package Documentation (src/gen_desk/repository/orgs)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Organization archival sources.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_orgs/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_orgs/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `OrganizationMembershipCollection`, `OrganizationMembershipRepository`,
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 1bd1e5df094b5b7a -->
+<!-- gdrm-hash: b7c96b5a43157237 -->

@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/military/README.md-->
-# Package Documentation (src/gda/repository/military)
+<!--Path: src/gen_desk/repository/military/README.md-->
+# Package Documentation (src/gen_desk/repository/military)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Military archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_military/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_military/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `BountyLandWarrantCollection`, `BountyLandWarrantRepository`, `Military
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 9946cdef3d861f67 -->
+<!-- gdrm-hash: 82eb2f227cb6639c -->

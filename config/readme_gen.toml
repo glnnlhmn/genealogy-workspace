@@ -499,20 +499,6 @@ test_path = "tests/test_gen_desk/test_util/test_id"
 quality_gate = ">= 95.0% Statement & Branch Coverage"
 
 [[packages]]
-path = "src/gen_desk/controllers"
-title = "Package Documentation (src/gen_desk/controllers)"
-role = "Architectural subsystem package."
-test_path = "tests/test_gen_desk/test_controllers"
-quality_gate = ">= 95.0% Statement & Branch Coverage"
-
-[[packages]]
-path = "src/gen_desk/views"
-title = "Package Documentation (src/gen_desk/views)"
-role = "Architectural subsystem package."
-test_path = "tests/test_gen_desk/test_views"
-quality_gate = ">= 95.0% Statement & Branch Coverage"
-
-[[packages]]
 path = "src/system/gen_db"
 title = "Package Documentation (src/system/gen_db)"
 role = "Database provisioning and environment setup subsystem facade."

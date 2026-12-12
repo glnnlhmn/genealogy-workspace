@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/base/source/README.md-->
-# Package Documentation (src/gda/model/base/source)
+<!--Path: src/gen_desk/model/base/source/README.md-->
+# Package Documentation (src/gen_desk/model/base/source)
 
 ## Architectural Role
 Foundational documentary source citations, metadata headers, and base record models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_base/test_source/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_base/test_source/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `RecordMetadata`, `SourceRecord`, `SourceReference`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 115bb2d2eba4412f -->
+<!-- gdrm-hash: afb49154888b2c12 -->

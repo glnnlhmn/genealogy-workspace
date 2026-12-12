@@ -1,12 +1,12 @@
-<!--Path: src/gda/util/README.md-->
-# Package Documentation (src/gda/util)
+<!--Path: src/gen_desk/util/README.md-->
+# Package Documentation (src/gen_desk/util)
 
 ## Architectural Role
 Public utility facade for the GDA domain framework.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_util/`
+- **Verification Suite:** `tests/test_gen_desk/test_util/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -24,4 +24,4 @@ Exports: `clean_string`, `clean_unique_strings`, `normalize_ascii`, `phonetic_ny
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: c62bdd69e957cc87 -->
+<!-- gdrm-hash: d4093c5d62395c86 -->

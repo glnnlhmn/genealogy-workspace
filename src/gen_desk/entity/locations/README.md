@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/locations/README.md-->
-# Package Documentation (src/gda/entity/locations)
+<!--Path: src/gen_desk/entity/locations/README.md-->
+# Package Documentation (src/gen_desk/entity/locations)
 
 ## Architectural Role
 Authoritative jurisdiction and location entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_locations/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_locations/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `LocationError`, `LocationHierarchyError`, `LocationNotFoundError`, `Lo
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 0aa1f6d97f8554f4 -->
+<!-- gdrm-hash: bed0a58dd16843b2 -->

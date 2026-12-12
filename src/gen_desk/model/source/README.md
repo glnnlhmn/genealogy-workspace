@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/README.md-->
-# Package Documentation (src/gda/model/source)
+<!--Path: src/gen_desk/model/source/README.md-->
+# Package Documentation (src/gen_desk/model/source)
 
 ## Architectural Role
 Archival documentary source record models across all historical domains.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -28,4 +28,4 @@ Exports: `AcademicCredentialRecord`, `AgriculturalScheduleEntry`, `AgriculturalS
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: cd7a6137f79aebaf -->
+<!-- gdrm-hash: 8cc72b26ac5bc449 -->

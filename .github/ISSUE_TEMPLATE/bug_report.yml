@@ -18,7 +18,7 @@ body:
     attributes:
       label: Target Area
       description: Affected package, module, CLI command, or test path
-      placeholder: e.g., src/gda/db/, src/cli/, tests/
+      placeholder: e.g., src/gen_desk/db/, src/cli/, tests/
     validations:
       required: true
 

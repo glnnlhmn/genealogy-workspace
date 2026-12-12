@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/entity/README.md-->
-# Package Documentation (src/gda/model/entity)
+<!--Path: src/gen_desk/model/entity/README.md-->
+# Package Documentation (src/gen_desk/model/entity)
 
 ## Architectural Role
 Authoritative domain entity dataclass definitions extending BaseEntity.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_entity/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_entity/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -26,4 +26,4 @@ Exports: `Fact`, `FactParticipant`, `Family`, `Individual`, `Location`, `Organiz
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: c54ebe160de91d05 -->
+<!-- gdrm-hash: 4c432fb3a01e9c5b -->

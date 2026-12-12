@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/probate/README.md-->
-# Package Documentation (src/gda/model/source/probate)
+<!--Path: src/gen_desk/model/source/probate/README.md-->
+# Package Documentation (src/gen_desk/model/source/probate)
 
 ## Architectural Role
 Last wills and testaments, codicils, estate inventories, and probate accounting models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_probate/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_probate/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `EstateInventoryRecord`, `InventoryLineItem`, `ProbateLedgerEntry`, `Pr
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 52cc584a4d039fd4 -->
+<!-- gdrm-hash: 90848d2a7d5b87c0 -->

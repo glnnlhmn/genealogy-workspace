@@ -17,7 +17,7 @@ body:
     attributes:
       label: Target Area
       description: Affected modules, configs, workflows, or tests
-      placeholder: e.g., src/gda/, config/, .github/workflows/
+      placeholder: e.g., src/gen_desk/, config/, .github/workflows/
     validations:
       required: true
 

@@ -1,6 +1,6 @@
 """Path: src/gen_desk/entity/_io.py
 
-Shared SQLite persistence, JSON import/export, and hydration helpers for gda.entity.
+Shared SQLite persistence, JSON import/export, and hydration helpers for gen_desk.entity.
 
 Operational Role:
     Centralizes repetitive load_from_db(), save_to_db(), import_file(), and

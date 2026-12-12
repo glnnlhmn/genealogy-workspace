@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/README.md-->
-# Package Documentation (src/gda/repository)
+<!--Path: src/gen_desk/repository/README.md-->
+# Package Documentation (src/gen_desk/repository)
 
 ## Architectural Role
 Unified persistence, query, and in-memory collection layer for GDA.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -23,7 +23,7 @@ Unified persistence, query, and in-memory collection layer for GDA.
 - **[probate/](probate/README.md)**: SQLite repositories and in-memory collections for Probate archival source records.
 - **[publications/](publications/README.md)**: SQLite repositories and in-memory collections for Publications archival source records.
 - **[vital/](vital/README.md)**: SQLite repositories and in-memory collections for Vital archival source records.
-- **[xref/](xref/README.md)**: SQLite repositories and in-memory collections for Cross-Reference (gda.model.xref)
+- **[xref/](xref/README.md)**: SQLite repositories and in-memory collections for Cross-Reference (gen_desk.model.xref)
 
 ## Module Inventory & Descriptions
 
@@ -40,4 +40,4 @@ Exports: `AcademicCredentialCollection`, `AcademicCredentialRepository`, `Baptis
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 961e8e0fcd17f4e5 -->
+<!-- gdrm-hash: b949c6a407ba3e13 -->

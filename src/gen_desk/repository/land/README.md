@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/land/README.md-->
-# Package Documentation (src/gda/repository/land)
+<!--Path: src/gen_desk/repository/land/README.md-->
+# Package Documentation (src/gen_desk/repository/land)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Land archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_land/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_land/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `LandDeedCollection`, `LandDeedRepository`, `LandGrantCollection`, `Lan
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 86ad22dfb0530aa5 -->
+<!-- gdrm-hash: fd67ff846ae4dc14 -->
