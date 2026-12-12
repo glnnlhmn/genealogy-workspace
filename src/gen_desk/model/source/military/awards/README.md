@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/military/awards/README.md-->
-# Package Documentation (src/gda/model/source/military/awards)
+<!--Path: src/gen_desk/model/source/military/awards/README.md-->
+# Package Documentation (src/gen_desk/model/source/military/awards)
 
 ## Architectural Role
 Military awards, valor decorations, unit citations, and campaign medals.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_military/test_awards/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_military/test_awards/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -20,4 +20,4 @@ Exports: `AwardScope`, `MilitaryAwardRecord`, `MilitaryAwardTier`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 0e40fb62bd1ede2c -->
+<!-- gdrm-hash: 38fde0bd5e5daa17 -->

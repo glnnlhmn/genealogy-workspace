@@ -1,6 +1,6 @@
 """Path: src/gen_desk/repository/xref/collection.py
 
-In-memory collections for Cross-Reference (gda.model.xref) bridge and index models.
+In-memory collections for Cross-Reference (gen_desk.model.xref) bridge and index models.
 
 Operational Role:
     Provides the 9 concrete in-memory XRef collection managers (and re-exports

@@ -1,6 +1,6 @@
 """Path: src/gen_desk/entity/_validation.py
 
-Shared URN, tombstone, cycle-detection, and secondary-index validators for gda.entity.
+Shared URN, tombstone, cycle-detection, and secondary-index validators for gen_desk.entity.
 
 Operational Role:
     Centralizes repetitive validation routines across all six entity subpackages

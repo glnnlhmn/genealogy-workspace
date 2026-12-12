@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/publications/README.md-->
-# Package Documentation (src/gda/repository/publications)
+<!--Path: src/gen_desk/repository/publications/README.md-->
+# Package Documentation (src/gen_desk/repository/publications)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Publications archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_publications/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_publications/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `NewspaperClipCollection`, `NewspaperClipRepository`, `PeriodicalArticl
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: fa47bddaf33e4b52 -->
+<!-- gdrm-hash: 0e0b2477f42944be -->

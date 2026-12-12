@@ -1,12 +1,12 @@
-<!--Path: src/gda/db/schema/migrations/README.md-->
-# Package Documentation (src/gda/db/schema/migrations)
+<!--Path: src/gen_desk/db/schema/migrations/README.md-->
+# Package Documentation (src/gen_desk/db/schema/migrations)
 
 ## Architectural Role
 Migration registry and automated script discovery for GDA DB schema.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_db/test_schema/test_migrations/`
+- **Verification Suite:** `tests/test_gen_desk/test_db/test_schema/test_migrations/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,11 +23,11 @@ Migration registry and automated script discovery for GDA DB schema.
 | `v008_sources_probate_land.py`                     | `1.0.1+build.1` | Migration v008: Archival source tables and indexes for Probate and Land domains.            |
 | `v009_sources_immigration_military.py`             | `1.0.1+build.1` | Migration v009: Archival source tables and indexes for Immigration and Military domains.    |
 | `v010_sources_education_manuscripts_orgs_other.py` | `1.0.1+build.1` | Migration v010: Archival source tables and indexes for Education, Manuscripts,              |
-| `v011_xrefs.py`                                    | `1.0.1+build.1` | Migration v011: Cross-reference bridge and derived index tables (gda.model.xref).           |
+| `v011_xrefs.py`                                    | `1.0.1+build.1` | Migration v011: Cross-reference bridge and derived index tables (gen_desk.model.xref).      |
 
 ## Public Exports & Consumption Contract
 Exports: `MIGRATION_REGISTRY`, `Migration`, `v001_places`, `v002_organizations`, `v003_personas`, `v004_facts`, `v005_indexes`, `v006_sources_vital_cemetery`, `v007_sources_enumerated_publications`, `v008_sources_probate_land`, `v009_sources_immigration_military`, `v010_sources_education_manuscripts_orgs_other`, `v011_xrefs`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: e6a58e253c30893c -->
+<!-- gdrm-hash: 90841e21e9cb3b1f -->

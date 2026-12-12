@@ -1,12 +1,12 @@
-<!--Path: src/gda/core/constants/README.md-->
-# Package Documentation (src/gda/core/constants)
+<!--Path: src/gen_desk/core/constants/README.md-->
+# Package Documentation (src/gen_desk/core/constants)
 
 ## Architectural Role
 Public facade for centralized GDA domain, military, and census constants.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_core/test_constants/`
+- **Verification Suite:** `tests/test_gen_desk/test_core/test_constants/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -22,4 +22,4 @@ Exports: `CENSUS_SHEET_SIDES`, `CIVIL_WAR_DRAFT_YEARS`, `COLONIAL_MILITIA_MAX_YE
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 8468545ec7987159 -->
+<!-- gdrm-hash: 119a638fb82868f9 -->

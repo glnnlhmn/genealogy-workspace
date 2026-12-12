@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/enumerated/README.md-->
-# Package Documentation (src/gda/repository/enumerated)
+<!--Path: src/gen_desk/repository/enumerated/README.md-->
+# Package Documentation (src/gen_desk/repository/enumerated)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Enumerated archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_enumerated/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_enumerated/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `DirectoryRollCollection`, `DirectoryRollRepository`, `PopulationSchedu
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: cb452f9363d3a56c -->
+<!-- gdrm-hash: d0ead9c8735a45a4 -->

@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/vital/README.md-->
-# Package Documentation (src/gda/model/source/vital)
+<!--Path: src/gen_desk/model/source/vital/README.md-->
+# Package Documentation (src/gen_desk/model/source/vital)
 
 ## Architectural Role
 Vital and sacramental event record definitions.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_vital/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_vital/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -24,4 +24,4 @@ Exports: `BaptismRecord`, `BirthRecord`, `DeathRecord`, `DivorceRecord`, `Marria
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: bfd4ee4206ec7b1f -->
+<!-- gdrm-hash: 47e0d51cc047863d -->

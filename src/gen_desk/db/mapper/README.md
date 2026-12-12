@@ -1,12 +1,12 @@
-<!--Path: src/gda/db/mapper/README.md-->
-# Package Documentation (src/gda/db/mapper)
+<!--Path: src/gen_desk/db/mapper/README.md-->
+# Package Documentation (src/gen_desk/db/mapper)
 
 ## Architectural Role
 Public facade and registry for GDA bidirectional SQLite row mappers.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_db/test_mapper/`
+- **Verification Suite:** `tests/test_gen_desk/test_db/test_mapper/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,11 +23,11 @@ Public facade and registry for GDA bidirectional SQLite row mappers.
 | `places.py`                           | `1.0.1+build.1` | Bidirectional SQLite row mappers for Location and Site place entities.                 |
 | `probate_land.py`                     | `1.0.1+build.1` | Bidirectional SQLite row mappers for Probate and Land archival source records.         |
 | `vital_cemetery.py`                   | `1.0.1+build.1` | Bidirectional SQLite row mappers for Vital and Cemetery archival source records.       |
-| `xref.py`                             | `1.0.1+build.1` | Bidirectional SQLite row mappers for Cross-Reference (gda.model.xref) models.          |
+| `xref.py`                             | `1.0.1+build.1` | Bidirectional SQLite row mappers for Cross-Reference (gen_desk.model.xref) models.     |
 
 ## Public Exports & Consumption Contract
 Exports: `AcademicCredentialRecordMapper`, `BaptismRecordMapper`, `BaseRowMapper`, `BirthRecordMapper`, `BountyLandWarrantRecordMapper`, `CemeteryMarkerRecordMapper`, `CemeteryRegistryRecordMapper`, `DeathRecordMapper`, `DirectoryRollRecordMapper`, `DivorceRecordMapper`, `EstateInventoryRecordMapper`, `FactParticipantXRefMapper`, `FactRowMapper`, `FamilyBibleRecordMapper`, `FamilyRowMapper`, `ImmigrationManifestRecordMapper`, `IndividualFamilyXRefMapper`, `IndividualOrganizationXRefMapper`, `IndividualRowMapper`, `IndividualSourceXRefMapper`, `IndividualSurnameXRefMapper`, `LandDeedRecordMapper`, `LandGrantRecordMapper`, `LocationRowMapper`, `LocationXRefMapper`, `MarriageRecordMapper`, `MediaXRefMapper`, `MilitaryAwardRecordMapper`, `MilitaryCasualtyRecordMapper`, `MilitaryDraftRecordMapper`, `MilitaryPensionRecordMapper`, `MilitaryServiceRecordMapper`, `NarrativeManuscriptRecordMapper`, `NaturalizationRecordMapper`, `NewspaperClipRecordMapper`, `OrganizationMembershipRecordMapper`, `OrganizationRosterRecordMapper`, `OrganizationRowMapper`, `OtherMiscellaneousRecordMapper`, `PeriodicalArticleRecordMapper`, `PopulationScheduleMapper`, `ProbateRecordMapper`, `PublicationMapper`, `SiteRowMapper`, `SiteXRefMapper`, `SupplementalScheduleMapper`, `SurnameXRefMapper`, `TaxAssessmentRecordMapper`, `_extract_id_str`, `_extract_year_from_text`, `get_mapper`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 531e8b51b21eab05 -->
+<!-- gdrm-hash: 5b403b50da3d743a -->

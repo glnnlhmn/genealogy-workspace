@@ -1,12 +1,12 @@
-<!--Path: src/gda/util/id/README.md-->
-# Package Documentation (src/gda/util/id)
+<!--Path: src/gen_desk/util/id/README.md-->
+# Package Documentation (src/gen_desk/util/id)
 
 ## Architectural Role
 Identifier mechanics package for SmartID (smart) and UUIDv4 (source) primitives.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_util/test_id/`
+- **Verification Suite:** `tests/test_gen_desk/test_util/test_id/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Modules export public interfaces explicitly declared in `__all__`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 42492642879df84b -->
+<!-- gdrm-hash: 5fc3cbb81ca2ac67 -->

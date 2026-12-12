@@ -1,6 +1,6 @@
 """Path: src/gen_desk/db/schema/migrations/v011_xrefs.py
 
-Migration v011: Cross-reference bridge and derived index tables (gda.model.xref).
+Migration v011: Cross-reference bridge and derived index tables (gen_desk.model.xref).
 
 Operational Role:
     Provisions the 9 relational cross-reference tables with compound primary

@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/education/README.md-->
-# Package Documentation (src/gda/model/source/education)
+<!--Path: src/gen_desk/model/source/education/README.md-->
+# Package Documentation (src/gen_desk/model/source/education)
 
 ## Architectural Role
 Historical diplomas, graduation certificates, yearbooks, and educational credentials.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_education/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_education/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -20,4 +20,4 @@ Exports: `AcademicCredentialRecord`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 64170f553a3067e9 -->
+<!-- gdrm-hash: 232f690a722f1c00 -->

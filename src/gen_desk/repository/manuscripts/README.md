@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/manuscripts/README.md-->
-# Package Documentation (src/gda/repository/manuscripts)
+<!--Path: src/gen_desk/repository/manuscripts/README.md-->
+# Package Documentation (src/gen_desk/repository/manuscripts)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Manuscripts archival sources.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_manuscripts/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_manuscripts/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `FamilyBibleCollection`, `FamilyBibleRepository`, `NarrativeManuscriptC
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 7e598fb978974a7b -->
+<!-- gdrm-hash: 6362c4f57aa73039 -->

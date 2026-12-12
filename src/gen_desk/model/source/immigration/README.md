@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/immigration/README.md-->
-# Package Documentation (src/gda/model/source/immigration)
+<!--Path: src/gen_desk/model/source/immigration/README.md-->
+# Package Documentation (src/gen_desk/model/source/immigration)
 
 ## Architectural Role
 Historical ship passenger arrival manifests, border crossings, and naturalization models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_immigration/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_immigration/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `ImmigrationManifestRecord`, `ManifestPassenger`, `NaturalizationRecord
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 12f76784b9aedbea -->
+<!-- gdrm-hash: f49a8348474f9728 -->

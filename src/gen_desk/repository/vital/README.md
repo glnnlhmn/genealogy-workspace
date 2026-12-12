@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/vital/README.md-->
-# Package Documentation (src/gda/repository/vital)
+<!--Path: src/gen_desk/repository/vital/README.md-->
+# Package Documentation (src/gen_desk/repository/vital)
 
 ## Architectural Role
 SQLite repositories and in-memory collections for Vital archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_vital/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_vital/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `BaptismCollection`, `BaptismRepository`, `BirthCollection`, `BirthRepo
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 6aa035816f36b738 -->
+<!-- gdrm-hash: d7e6ad7b209f8d64 -->

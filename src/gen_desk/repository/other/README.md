@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/other/README.md-->
-# Package Documentation (src/gda/repository/other)
+<!--Path: src/gen_desk/repository/other/README.md-->
+# Package Documentation (src/gen_desk/repository/other)
 
 ## Architectural Role
 SQLite repository and in-memory collection for Other Miscellaneous archival sources.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_other/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_other/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `OtherMiscellaneousCollection`, `OtherMiscellaneousRepository`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: df9aaeebd691c6b4 -->
+<!-- gdrm-hash: 1b3e0544d03e3f6b -->

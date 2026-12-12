@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/facts/README.md-->
-# Package Documentation (src/gda/entity/facts)
+<!--Path: src/gen_desk/entity/facts/README.md-->
+# Package Documentation (src/gen_desk/entity/facts)
 
 ## Architectural Role
 Authoritative evidentiary fact entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_facts/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_facts/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `FactError`, `FactNotFoundError`, `FactValidationError`, `Facts`, `can_
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 00c0008a3fe88854 -->
+<!-- gdrm-hash: 0661f179dbb51da6 -->

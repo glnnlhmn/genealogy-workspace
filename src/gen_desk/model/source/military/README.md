@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/military/README.md-->
-# Package Documentation (src/gda/model/source/military)
+<!--Path: src/gen_desk/model/source/military/README.md-->
+# Package Documentation (src/gen_desk/model/source/military)
 
 ## Architectural Role
 Authoritative military service, draft, pension, casualty, and awards domain models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_military/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_military/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -27,4 +27,4 @@ Exports: `AwardScope`, `BountyLandAct`, `BountyLandWarrantRecord`, `CasualtyCate
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: cb21211263c886d3 -->
+<!-- gdrm-hash: fa55fcb67fd12ded -->

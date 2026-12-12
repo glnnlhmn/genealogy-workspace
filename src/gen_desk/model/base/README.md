@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/base/README.md-->
-# Package Documentation (src/gda/model/base)
+<!--Path: src/gen_desk/model/base/README.md-->
+# Package Documentation (src/gen_desk/model/base)
 
 ## Architectural Role
 Foundational composite value objects, entity envelopes, and lifecycle mixins.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_base/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_base/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -17,7 +17,7 @@ Foundational composite value objects, entity envelopes, and lifecycle mixins.
 
 | Module           | Version         | Canonical Description                                                                |
 | :--------------- | :-------------- | :----------------------------------------------------------------------------------- |
-| `_coerce.py`     | `1.0.1+build.1` | Shared internal coercion and JSON parsing helpers for gda.model.base.                |
+| `_coerce.py`     | `1.0.1+build.1` | Shared internal coercion and JSON parsing helpers for gen_desk.model.base.           |
 | `address.py`     | `1.0.1+build.1` | Structured postal address representation using Pydantic dataclasses.                 |
 | `age.py`         | `1.0.1+build.1` | Age record representation using Pydantic dataclasses.                                |
 | `association.py` | `1.0.1+build.1` | Associated participant representation using Pydantic dataclasses.                    |
@@ -37,4 +37,4 @@ Exports: `Address`, `Age`, `AssociatedIndividual`, `AuditStamp`, `BaseEntity`, `
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 7f18ac6b8c9ac07c -->
+<!-- gdrm-hash: a1e1ea2b1697eb74 -->

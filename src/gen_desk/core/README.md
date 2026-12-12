@@ -1,12 +1,12 @@
-<!--Path: src/gda/core/README.md-->
-# Package Documentation (src/gda/core)
+<!--Path: src/gen_desk/core/README.md-->
+# Package Documentation (src/gen_desk/core)
 
 ## Architectural Role
 Core infrastructure, configuration, error contracts, and runtime introspection.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_core/`
+- **Verification Suite:** `tests/test_gen_desk/test_core/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Subpackages
@@ -30,4 +30,4 @@ Exports: `ALPHA_FILTER_PATTERN`, `ALPHA_FILTER_REGEX`, `ANY_WHITESPACE_PATTERN`,
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 570f8fa78f7769ea -->
+<!-- gdrm-hash: 06b2dbc0ea10a1fa -->

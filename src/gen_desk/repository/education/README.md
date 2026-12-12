@@ -1,12 +1,12 @@
-<!--Path: src/gda/repository/education/README.md-->
-# Package Documentation (src/gda/repository/education)
+<!--Path: src/gen_desk/repository/education/README.md-->
+# Package Documentation (src/gen_desk/repository/education)
 
 ## Architectural Role
 SQLite repository and in-memory collection for Education archival source records.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_repository/test_education/`
+- **Verification Suite:** `tests/test_gen_desk/test_repository/test_education/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `AcademicCredentialCollection`, `AcademicCredentialRepository`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: dfc0008a6ccaf8d7 -->
+<!-- gdrm-hash: 68fd6857f6f03d21 -->

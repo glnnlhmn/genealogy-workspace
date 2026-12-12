@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/families/README.md-->
-# Package Documentation (src/gda/entity/families)
+<!--Path: src/gen_desk/entity/families/README.md-->
+# Package Documentation (src/gen_desk/entity/families)
 
 ## Architectural Role
 Authoritative domestic family unit entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_families/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_families/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `Families`, `FamilyError`, `FamilyNotFoundError`, `FamilyValidationErro
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: abceb982128c298d -->
+<!-- gdrm-hash: 0a77431dd001e4d8 -->

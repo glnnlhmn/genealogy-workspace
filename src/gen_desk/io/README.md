@@ -1,12 +1,12 @@
-<!--Path: src/gda/io/README.md-->
-# Package Documentation (src/gda/io)
+<!--Path: src/gen_desk/io/README.md-->
+# Package Documentation (src/gen_desk/io)
 
 ## Architectural Role
 Genealogy Digital Archive I/O and persistence infrastructure.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_io/`
+- **Verification Suite:** `tests/test_gen_desk/test_io/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -24,4 +24,4 @@ Exports: `AtomicWriteError`, `AtomicWriter`, `BackupError`, `DirectoryCreationEr
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 3c9ec89f976db84f -->
+<!-- gdrm-hash: 4b6f6d5ff1876b38 -->

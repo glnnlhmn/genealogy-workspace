@@ -1,6 +1,6 @@
 """Path: src/gen_desk/model/base/_coerce.py
 
-Shared internal coercion and JSON parsing helpers for gda.model.base.
+Shared internal coercion and JSON parsing helpers for gen_desk.model.base.
 
 Operational Role:
     Centralizes optional token-style string cleaning (delegating to

@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/manuscripts/README.md-->
-# Package Documentation (src/gda/model/source/manuscripts)
+<!--Path: src/gen_desk/model/source/manuscripts/README.md-->
+# Package Documentation (src/gen_desk/model/source/manuscripts)
 
 ## Architectural Role
 Family Bible vital registers, manuscript collections, correspondence, diaries, and narratives.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_manuscripts/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_manuscripts/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `BibleRegisterEntry`, `FamilyBibleRecord`, `NarrativeManuscriptRecord`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 69f8c0126a59ef06 -->
+<!-- gdrm-hash: 0d404a87377107c8 -->

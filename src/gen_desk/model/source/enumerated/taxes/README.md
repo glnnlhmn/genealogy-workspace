@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/enumerated/taxes/README.md-->
-# Package Documentation (src/gda/model/source/enumerated/taxes)
+<!--Path: src/gen_desk/model/source/enumerated/taxes/README.md-->
+# Package Documentation (src/gen_desk/model/source/enumerated/taxes)
 
 ## Architectural Role
 Historical tax assessment rolls, septennial censuses, and freemen/exoneration lists.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_enumerated/test_taxes/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_enumerated/test_taxes/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `AssessedProperty`, `SeptennialCensusRecord`, `TaxAssessmentRecord`, `T
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 5f9eb8bf12759611 -->
+<!-- gdrm-hash: d6b9af3f27e257e3 -->

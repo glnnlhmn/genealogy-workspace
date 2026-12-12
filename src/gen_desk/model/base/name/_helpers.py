@@ -1,6 +1,6 @@
 """Path: src/gen_desk/model/base/name/_helpers.py
 
-Shared validation, assembly, and copy-on-write lifecycle helpers for gda.model.base.name.
+Shared validation, assembly, and copy-on-write lifecycle helpers for gen_desk.model.base.name.
 
 Operational Role:
     Provides NameLifecycleMixin (copy-on-write mutators for raw, canonical,

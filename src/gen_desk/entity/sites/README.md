@@ -1,12 +1,12 @@
-<!--Path: src/gda/entity/sites/README.md-->
-# Package Documentation (src/gda/entity/sites)
+<!--Path: src/gen_desk/entity/sites/README.md-->
+# Package Documentation (src/gen_desk/entity/sites)
 
 ## Architectural Role
 Authoritative physical site entity management subpackage.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_entity/test_sites/`
+- **Verification Suite:** `tests/test_gen_desk/test_entity/test_sites/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -23,4 +23,4 @@ Exports: `SiteError`, `SiteNotFoundError`, `SiteValidationError`, `Sites`, `can_
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: c60a004e4ebd6674 -->
+<!-- gdrm-hash: ba938ec200e473e7 -->

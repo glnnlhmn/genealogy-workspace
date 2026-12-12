@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/other/README.md-->
-# Package Documentation (src/gda/model/source/other)
+<!--Path: src/gen_desk/model/source/other/README.md-->
+# Package Documentation (src/gen_desk/model/source/other)
 
 ## Architectural Role
 Flexible catch-all models for miscellaneous historical records, ephemera, and untyped items.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_other/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_other/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -20,4 +20,4 @@ Exports: `OtherMiscellaneousRecord`.
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 388ee292e6d9826d -->
+<!-- gdrm-hash: 8cfb69bf8092a762 -->

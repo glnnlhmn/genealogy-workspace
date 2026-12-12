@@ -1,12 +1,12 @@
-<!--Path: src/gda/model/source/cemetery/README.md-->
-# Package Documentation (src/gda/model/source/cemetery)
+<!--Path: src/gen_desk/model/source/cemetery/README.md-->
+# Package Documentation (src/gen_desk/model/source/cemetery)
 
 ## Architectural Role
 Cemetery marker, monument, plot ledger, and grave survey domain models.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_model/test_source/test_cemetery/`
+- **Verification Suite:** `tests/test_gen_desk/test_model/test_source/test_cemetery/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -21,4 +21,4 @@ Exports: `CemeteryMarkerRecord`, `CemeteryPlotEntry`, `CemeteryRegistryRecord`, 
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: ca096496c806fd1c -->
+<!-- gdrm-hash: 157d8d6754d4aeff -->

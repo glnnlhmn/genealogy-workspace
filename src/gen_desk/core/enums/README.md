@@ -1,12 +1,12 @@
-<!--Path: src/gda/core/enums/README.md-->
-# Package Documentation (src/gda/core/enums)
+<!--Path: src/gen_desk/core/enums/README.md-->
+# Package Documentation (src/gen_desk/core/enums)
 
 ## Architectural Role
 Authoritative categorical and domain enumerations package for GDA Core.
 
 ## Quality Gate & Verification Status
 - **Quality Gate:** >= 95.0% Statement & Branch Coverage
-- **Verification Suite:** `tests/test_gda/test_core/test_enums/`
+- **Verification Suite:** `tests/test_gen_desk/test_core/test_enums/`
 - **Operational Invariant:** In-memory verification, hermetic test isolation, zero warnings.
 
 ## Module Inventory & Descriptions
@@ -34,4 +34,4 @@ Exports: `AffiliationType`, `ArrivalPassageClass`, `AssociatedRole`, `AwardScope
 
 ---
 Generated dynamically by `gen_desk_tools.readme_gen` (`gd-readme`).
-<!-- gdrm-hash: 53eba7105c131858 -->
+<!-- gdrm-hash: ff47415c9617e2d3 -->
