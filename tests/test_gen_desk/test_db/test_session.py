@@ -92,7 +92,7 @@ def test_session_manager_custom_config_app_config_and_env_resolution(tmp_path: P
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
         """
-[tool.gda.environments.PROD]
+[tool.gen_desk.environments.PROD]
 db_name = "gda_prod.db"
 db_path = "data/db/gda_prod.db"
 timeout_seconds = 30.0
@@ -399,3 +399,32 @@ def test_session_manager_check_integrity_and_backup_to(
     with patch("sqlite3.connect", side_effect=_fail_on_dst_connect):
         with pytest.raises(DatabaseOperationalError, match="disk full"):
             disk_session.backup_to(tmp_path / "backups" / "fail.db")
+
+
+@pytest.mark.unit
+def test_session_savepoint_inactive_transaction_and_backup_copy_error(tmp_path: Path) -> None:
+    """Cover inactive-transaction savepoint exits and backup_copy sqlite3.Error translation."""
+    session = DatabaseSessionManager(tmp_path / "edge_cases.db")
+
+    # _nested_savepoint: normal exit and exception exit when conn.in_transaction is False
+    mock_conn = MagicMock(spec=sqlite3.Connection)
+    mock_conn.in_transaction = False
+
+    with session._nested_savepoint(mock_conn):
+        pass
+
+    with pytest.raises(RuntimeError, match="boom"):
+        with session._nested_savepoint(mock_conn):
+            raise RuntimeError("boom")
+
+    executed_sql = [call.args[0] for call in mock_conn.execute.call_args_list]
+    assert len(executed_sql) == 2
+    assert all(sql.startswith("SAVEPOINT ") for sql in executed_sql)
+
+    # backup_to: src_conn.backup(dst_conn) raises sqlite3.OperationalError -> backup_copy
+    mock_src = MagicMock(spec=sqlite3.Connection)
+    mock_src.backup.side_effect = sqlite3.OperationalError("backup copy failed")
+    with patch.object(session, "get_connection") as mock_get:
+        mock_get.return_value.__enter__.return_value = mock_src
+        with pytest.raises(DatabaseOperationalError, match="backup copy failed"):
+            session.backup_to(tmp_path / "backups" / "copy_fail.db")

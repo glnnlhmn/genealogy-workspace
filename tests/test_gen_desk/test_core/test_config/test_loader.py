@@ -146,13 +146,13 @@ def test_apply_env_vars_skips_config_path_and_deeply_nested_keys() -> None:
     """Verify apply_env_vars skips CONFIG_PATH, unprefixed keys, and 3-part keys."""
     merged: dict[str, Any] = {"database": {}, "logging": {}}
     env_source = {
-        "GDA_CONFIG_PATH": "/tmp/custom.toml",
-        "GDA_DATABASE__HOST": "db.local",
-        "GDA_DATABASE__EXTRA__TOO_DEEP": "ignored",
+        "GEN_DESK_CONFIG_PATH": "/tmp/custom.toml",
+        "GEN_DESK_DATABASE__HOST": "db.local",
+        "GEN_DESK_DATABASE__EXTRA__TOO_DEEP": "ignored",
         "OTHER_APP_NAME": "ignored",
     }
 
-    apply_env_vars(merged, env_source, "GDA_")
+    apply_env_vars(merged, env_source, "GEN_DESK_")
 
     assert merged == {"database": {"host": "db.local"}, "logging": {}}
 
@@ -164,7 +164,7 @@ def test_apply_environment_db_overlay_noop_without_selector() -> None:
     merged: dict[str, Any] = {"database": {}, "logging": {}}
     envs: dict[str, Any] = {"DEV": {"db_name": "dev.db"}}
 
-    apply_environment_db_overlay(merged, envs, None, {}, "GDA_")
+    apply_environment_db_overlay(merged, envs, None, {}, "GEN_DESK_")
 
     assert merged["database"] == {}
 
@@ -180,22 +180,22 @@ def test_resolve_config_file_raises_when_explicit_path_missing(tmp_path: Path) -
     """Verify resolve_config_file raises ConfigParseError for nonexistent explicit path."""
     missing = tmp_path / "nope.toml"
     with pytest.raises(ConfigParseError) as exc_info:
-        resolve_config_file(missing, tmp_path, {}, "GDA_")
+        resolve_config_file(missing, tmp_path, {}, "GEN_DESK_")
     assert exc_info.value.error_code == "ERR_CONFIG_FILE_NOT_FOUND"
 
 
 @pytest.mark.integration
 def test_resolve_config_file_returns_none_when_no_files_present(tmp_path: Path) -> None:
     """Verify resolve_config_file returns None when root has neither default TOML file."""
-    assert resolve_config_file(None, tmp_path, {}, "GDA_") is None
+    assert resolve_config_file(None, tmp_path, {}, "GEN_DESK_") is None
 
 
 @pytest.mark.integration
 def test_read_toml_file_extracts_tool_gda_from_pyproject(tmp_path: Path) -> None:
-    """Verify read_toml_file reads strictly [tool.gda] from pyproject.toml."""
+    """Verify read_toml_file reads strictly [tool.gen_desk] from pyproject.toml."""
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
-        '[project]\nname = "ignored"\n\n[tool.gda]\napp_name = "From PyProject"\n',
+        '[project]\nname = "ignored"\n\n[tool.gen_desk]\napp_name = "From PyProject"\n',
         encoding="utf-8",
     )
     assert read_toml_file(pyproject) == {"app_name": "From PyProject"}

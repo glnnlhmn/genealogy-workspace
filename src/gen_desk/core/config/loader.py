@@ -11,7 +11,7 @@ Operational Role:
 Functions:
  resolve_config_file: Locate active TOML file via explicit path, env var, or root.
  read_toml_file: Parse TOML from disk and extract the GDA configuration table.
- apply_toml_section: Merge [tool.gda] fields and return any environments table.
+ apply_toml_section: Merge [tool.gen_desk] fields and return any environments table.
  extract_env_db_settings: Extract target-environment DB settings from environments.
  apply_environment_db_overlay: Overlay matching environment DB settings onto payload.
  coerce_env_val: Coerce explicit boolean words while preserving raw string tokens.
@@ -71,7 +71,7 @@ def extract_env_db_settings(
     environments_table: Mapping[str, Any],
     target_env: str,
 ) -> dict[str, Any]:
-    """Extract database settings for target_env from [tool.gda.environments].
+    """Extract database settings for target_env from [tool.gen_desk.environments].
 
     Supports both nested `[environments.<ENV>.database]` tables and flat
     database keys placed directly under `[environments.<ENV>]`.
@@ -122,8 +122,8 @@ def resolve_config_file(
 def read_toml_file(file_to_load: Path) -> dict[str, Any]:
     """Read and parse a TOML configuration file into a raw GDA section dictionary.
 
-    For `pyproject.toml`, reads strictly from `[tool.gda]`. For standalone TOML
-    files, prefers `[tool.gda]` when present and falls back to the root table.
+    For `pyproject.toml`, reads strictly from `[tool.gen_desk]`. For standalone TOML
+    files, prefers `[tool.gen_desk]` when present and falls back to the root table.
 
     Raises:
         ConfigParseError: On filesystem read errors or invalid TOML syntax.
@@ -139,15 +139,15 @@ def read_toml_file(file_to_load: Path) -> dict[str, Any]:
         ) from exc
 
     if file_to_load.name == "pyproject.toml":
-        return dict(raw_toml.get("tool", {}).get("gda", {}))
-    return dict(raw_toml.get("tool", {}).get("gda", raw_toml))
+        return dict(raw_toml.get("tool", {}).get("gen_desk", {}))
+    return dict(raw_toml.get("tool", {}).get("gen_desk", raw_toml))
 
 
 def apply_toml_section(
     merged: dict[str, Any],
     gda_section: Mapping[str, Any],
 ) -> dict[str, Any]:
-    """Merge [tool.gda] scalar, database, and logging settings into merged.
+    """Merge [tool.gen_desk] scalar, database, and logging settings into merged.
 
     Returns:
         A shallow copy of the `environments` mapping if present, else `{}`.
@@ -214,7 +214,7 @@ def apply_environment_db_overlay(
     env_source: Mapping[str, str],
     env_prefix: str,
 ) -> None:
-    """Apply matching [tool.gda.environments.<ENV>] database settings when active."""
+    """Apply matching [tool.gen_desk.environments.<ENV>] database settings when active."""
     if env_name is not None:
         merged["environment"] = env_name
 

@@ -188,7 +188,7 @@ warn_required_dynamic_aliases = true
 # ------------------------------------------------------------------------------
 # 9. GDA CANONICAL WORKSPACE STORAGE ROOTS
 # ------------------------------------------------------------------------------
-[tool.gda.storage]
+[tool.gen_desk.storage]
 profiles_dir = "data/profiles"            # JSON user/researcher profile configurations
 reference_dir = "data/reference"          # Read-only reference authorities and lookup tables
 archive_dir = "archive"                   # Root archival storage directory
@@ -197,13 +197,13 @@ backup_root = "archive/backups_workspace" # Default workspace-level backup desti
 # ------------------------------------------------------------------------------
 # 10. GDA RUNTIME & ENVIRONMENT DATABASE CONFIGURATION
 # ------------------------------------------------------------------------------
-[tool.gda]
+[tool.gen_desk]
 app_name = "Genealogy Digital Archive"
 environment = "development"
 debug = false
 
 # --- 10.1 Default Fallback SQLite Database ---
-[tool.gda.database]
+[tool.gen_desk.database]
 engine = "sqlite"
 db_name = "archive.db"
 db_path = "data/archive.db"
@@ -213,25 +213,25 @@ foreign_keys = true             # Enforce relational foreign-key constraints on 
 synchronous = "NORMAL"          # Balance durability and WAL write performance
 
 # --- 10.2 Environment-Specific Database Targets ---
-[tool.gda.environments.DEV]
+[tool.gen_desk.environments.DEV]
 engine = "sqlite"
 db_name = "gda_dev.db"
 db_path = "data/db/gda_dev.db"
 timeout_seconds = 30.0
 
-[tool.gda.environments.TEST]
+[tool.gen_desk.environments.TEST]
 engine = "sqlite"
 db_name = "gda_test.db"
 db_path = "data/db/gda_test.db"
 timeout_seconds = 15.0
 
-[tool.gda.environments.STAGING]
+[tool.gen_desk.environments.STAGING]
 engine = "sqlite"
 db_name = "gda_staging.db"
 db_path = "data/db/gda_staging.db"
 timeout_seconds = 30.0
 
-[tool.gda.environments.PROD]
+[tool.gen_desk.environments.PROD]
 engine = "sqlite"
 db_name = "gda_prod.db"
 db_path = "data/db/gda_prod.db"

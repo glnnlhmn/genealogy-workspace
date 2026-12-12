@@ -60,7 +60,7 @@ def test_get_git_root_fallback_on_error(monkeypatch):
 @pytest.mark.unit
 def test_get_staged_files_returns_normalized_paths(monkeypatch, tmp_path: Path):
     """Verify get_staged_files returns normalized forward-slash relative paths."""
-    git_output = "src\\gda\\core\\logging.py\ntests/test_gda/test_core.py\n"
+    git_output = "src\\gen_desk\\core\\logging.py\ntests/test_gen_desk/test_core.py\n"
     monkeypatch.setattr(
         subprocess,
         "run",
@@ -69,7 +69,7 @@ def test_get_staged_files_returns_normalized_paths(monkeypatch, tmp_path: Path):
         ),
     )
     staged = get_staged_files(tmp_path)
-    assert staged == ["src/gda/core/logging.py", "tests/test_gda/test_core.py"]
+    assert staged == ["src/gen_desk/core/logging.py", "tests/test_gen_desk/test_core.py"]
 
 
 @pytest.mark.unit
@@ -94,12 +94,12 @@ def test_determine_test_targets_run_all(tmp_path: Path):
     """Verify run_all discovers all test_ subdirectories under tests/."""
     tests_dir = tmp_path / "tests"
     tests_dir.mkdir()
-    (tests_dir / "test_gda").mkdir()
+    (tests_dir / "test_gen_desk").mkdir()
     (tests_dir / "test_system").mkdir()
     (tests_dir / "fixtures").mkdir()
 
     targets = determine_test_targets(tmp_path, run_all=True)
-    assert targets == ["tests/test_gda", "tests/test_system"]
+    assert targets == ["tests/test_gen_desk", "tests/test_system"]
 
 
 @pytest.mark.unit
@@ -112,11 +112,11 @@ def test_determine_test_targets_run_all_missing_tests_dir(tmp_path: Path):
 @pytest.mark.unit
 def test_determine_test_targets_explicit_targets(tmp_path: Path):
     """Verify explicit targets are mapped to tests/ directories."""
-    explicit = ["tests/test_gda/test_core.py", "src/system/hooks", "gda", ""]
+    explicit = ["tests/test_gen_desk/test_core.py", "src/system/hooks", "gen_desk", ""]
     targets = determine_test_targets(tmp_path, explicit_targets=explicit)
-    assert "tests/test_gda/test_core.py" in targets
+    assert "tests/test_gen_desk/test_core.py" in targets
     assert "tests/test_system" in targets
-    assert "tests/test_gda" in targets
+    assert "tests/test_gen_desk" in targets
 
 
 @pytest.mark.unit
@@ -130,12 +130,12 @@ def test_determine_test_targets_explicit_empty_list(tmp_path: Path):
 def test_determine_test_targets_from_staged_files(tmp_path: Path):
     """Verify staged source and test files map to corresponding test targets."""
     staged = [
-        "src/gda/core/logging.py",
+        "src/gen_desk/core/logging.py",
         "tests/test_system/test_gsi.py",
         "docs/index.md",
     ]
     targets = determine_test_targets(tmp_path, staged_files=staged)
-    assert "tests/test_gda" in targets
+    assert "tests/test_gen_desk" in targets
     assert "tests/test_system/test_gsi.py" in targets
     assert len(targets) == 2
 
@@ -166,7 +166,7 @@ def test_run_ruff_checks_format_failure(monkeypatch, tmp_path: Path, capsys):
         "run",
         lambda *args, **kwargs: subprocess.CompletedProcess(args=args[0], returncode=1),
     )
-    code = run_ruff_checks(tmp_path, ["src/gda/core.py"])
+    code = run_ruff_checks(tmp_path, ["src/gen_desk/core.py"])
     captured = capsys.readouterr()
     assert code == 1
     assert "Ruff formatting check failed" in captured.out
@@ -182,7 +182,7 @@ def test_run_ruff_checks_lint_failure(monkeypatch, tmp_path: Path, capsys):
         return subprocess.CompletedProcess(args=cmd, returncode=2)
 
     monkeypatch.setattr(subprocess, "run", mock_run)
-    code = run_ruff_checks(tmp_path, ["src/gda/core.py"])
+    code = run_ruff_checks(tmp_path, ["src/gen_desk/core.py"])
     captured = capsys.readouterr()
     assert code == 2
     assert "Ruff lint inspection failed" in captured.out
@@ -196,7 +196,7 @@ def test_run_ruff_checks_all_pass(monkeypatch, tmp_path: Path):
         "run",
         lambda *args, **kwargs: subprocess.CompletedProcess(args=args[0], returncode=0),
     )
-    assert run_ruff_checks(tmp_path, ["src/gda/core.py"]) == 0
+    assert run_ruff_checks(tmp_path, ["src/gen_desk/core.py"]) == 0
 
 
 # ==========================================================================
@@ -225,7 +225,7 @@ def test_run_targeted_tests_missing_on_disk_skips(tmp_path: Path, capsys):
 @pytest.mark.integration
 def test_run_targeted_tests_executes_pytest(monkeypatch, tmp_path: Path, capsys):
     """Verify run_targeted_tests executes pytest for existing targets."""
-    target_dir = tmp_path / "tests" / "test_gda"
+    target_dir = tmp_path / "tests" / "test_gen_desk"
     target_dir.mkdir(parents=True)
 
     executed_cmd: list[str] = []
@@ -235,10 +235,10 @@ def test_run_targeted_tests_executes_pytest(monkeypatch, tmp_path: Path, capsys)
         return subprocess.CompletedProcess(args=cmd, returncode=0)
 
     monkeypatch.setattr(subprocess, "run", mock_run)
-    code = run_targeted_tests(tmp_path, ["tests/test_gda"])
+    code = run_targeted_tests(tmp_path, ["tests/test_gen_desk"])
     captured = capsys.readouterr()
     assert code == 0
-    assert "Running targeted tests: tests/test_gda" in captured.out
+    assert "Running targeted tests: tests/test_gen_desk" in captured.out
     assert any("smoke or unit" in part for part in executed_cmd)
 
 

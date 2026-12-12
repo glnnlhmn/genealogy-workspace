@@ -112,7 +112,7 @@ class AppConfig(ImmutableBaseModel):
         *,
         config_path: str | Path | None = None,
     ) -> Self:
-        """Load AppConfig and resolve [tool.gda.environments.<ENV>] database settings."""
+        """Load AppConfig and resolve [tool.gen_desk.environments.<ENV>] database settings."""
         return cls.load(
             config_path=config_path,
             root_path=root_path,
@@ -126,7 +126,7 @@ class AppConfig(ImmutableBaseModel):
         *,
         root_path: str | Path | None = None,
         env_name: str | None = None,
-        env_prefix: str = "GDA_",
+        env_prefix: str = "GEN_DESK_",
         env_vars: Mapping[str, str] | None = None,
         overrides: dict[str, Any] | None = None,
     ) -> Self:
@@ -134,9 +134,9 @@ class AppConfig(ImmutableBaseModel):
 
         Precedence (lowest to highest):
             1. Built-in Pydantic defaults
-            2. Discovered or explicit TOML file (`[tool.gda]`)
-            3. Matching `[tool.gda.environments.<ENV>]` database block
-            4. Prefixed environment variables (`GDA_*`)
+            2. Discovered or explicit TOML file (`[tool.gen_desk]`)
+            3. Matching `[tool.gen_desk.environments.<ENV>]` database block
+            4. Prefixed environment variables (`GEN_DESK_*`)
             5. Explicit runtime `overrides`
 
         Raises:

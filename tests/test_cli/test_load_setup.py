@@ -35,7 +35,7 @@ def workspace_env(tmp_path: Path) -> Path:
     root.mkdir(parents=True, exist_ok=True)
 
     pyproject_content = (
-        b"[tool.gda.environments.DEV]\n"
+        b"[tool.gen_desk.environments.DEV]\n"
         b'db_path = "data/db/gen_desk_dev.sqlite"\n'
         b'intake_dir = "data/intake/dev"\n'
         b"timeout_seconds = 10.0\n"

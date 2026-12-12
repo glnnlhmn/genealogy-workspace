@@ -95,11 +95,11 @@ def test_app_config_environment_variables_and_overrides_precedence(
     )
 
     env_map = {
-        "GDA_APP_NAME": "Env Name",
-        "GDA_DEBUG": "true",
-        "GDA_DATABASE__BUSY_TIMEOUT": "12000",
-        "GDA_DATABASE__USERNAME": "db_user",
-        "GDA_LOGGING__LOG_TO_FILE": "no",
+        "GEN_DESK_APP_NAME": "Env Name",
+        "GEN_DESK_DEBUG": "true",
+        "GEN_DESK_DATABASE__BUSY_TIMEOUT": "12000",
+        "GEN_DESK_DATABASE__USERNAME": "db_user",
+        "GEN_DESK_LOGGING__LOG_TO_FILE": "no",
         "UNRELATED_VAR": "ignored",
     }
     overrides = {
@@ -123,7 +123,7 @@ def test_app_config_environment_variables_and_overrides_precedence(
 
 # ==============================================================================
 # GROUP 3: Edge Cases & Boundary Conditions
-# Note: Scalar env keys, GDA_ENVIRONMENT overlay, host isolation, and coercion.
+# Note: Scalar env keys, GEN_DESK_ENVIRONMENT overlay, host isolation, and coercion.
 # ==============================================================================
 
 
@@ -133,8 +133,8 @@ def test_app_config_env_nested_on_non_dict_section_ignored(tmp_path: Path) -> No
     cfg = AppConfig.load(
         root_path=tmp_path,
         env_vars={
-            "GDA_APP_NAME": "ScalarApp",
-            "GDA_APP_NAME__SUBKEY": "IgnoredSubkey",
+            "GEN_DESK_APP_NAME": "ScalarApp",
+            "GEN_DESK_APP_NAME__SUBKEY": "IgnoredSubkey",
         },
     )
     assert cfg.app_name == "ScalarApp"
@@ -145,11 +145,11 @@ def test_app_config_env_nested_on_non_dict_section_ignored(tmp_path: Path) -> No
 def test_app_config_load_applies_env_overlay_from_gda_environment_var_alone(
     tmp_path: Path,
 ) -> None:
-    """Verify setting only GDA_ENVIRONMENT activates the matching TOML environment overlay."""
+    """Verify setting only GEN_DESK_ENVIRONMENT activates the matching TOML environment overlay."""
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
-        '[tool.gda]\napp_name = "Env Overlay Test"\n\n'
-        '[tool.gda.environments.PROD]\ndb_name = "gda_prod.db"\n'
+        '[tool.gen_desk]\napp_name = "Env Overlay Test"\n\n'
+        '[tool.gen_desk.environments.PROD]\ndb_name = "gda_prod.db"\n'
         'db_path = "data/db/gda_prod.db"\ntimeout_seconds = 40.0\n',
         encoding="utf-8",
     )
@@ -157,7 +157,7 @@ def test_app_config_load_applies_env_overlay_from_gda_environment_var_alone(
     cfg = AppConfig.load(
         config_path=pyproject,
         root_path=tmp_path,
-        env_vars={"GDA_ENVIRONMENT": "PROD"},
+        env_vars={"GEN_DESK_ENVIRONMENT": "PROD"},
     )
     assert cfg.environment == "production"
     assert cfg.database.db_name == "gda_prod.db"
@@ -170,8 +170,8 @@ def test_app_config_host_env_vars_isolated_by_explicit_env_map(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Verify host GDA_* env vars apply by default and are isolated by env_vars={}."""
-    monkeypatch.setenv("GDA_APP_NAME", "HostLeakedArchive")
+    """Verify host GEN_DESK_* env vars apply by default and are isolated by env_vars={}."""
+    monkeypatch.setenv("GEN_DESK_APP_NAME", "HostLeakedArchive")
 
     cfg_from_host = AppConfig.load(root_path=tmp_path)
     assert cfg_from_host.app_name == "HostLeakedArchive"
@@ -186,19 +186,23 @@ def test_app_config_host_env_vars_isolated_by_explicit_env_map(
     ("env_map", "expected_app_name", "expected_debug", "expected_log_to_file"),
     [
         (
-            {"GDA_APP_NAME": "1", "GDA_DEBUG": "1", "GDA_LOGGING__LOG_TO_FILE": "0"},
+            {"GEN_DESK_APP_NAME": "1", "GEN_DESK_DEBUG": "1", "GEN_DESK_LOGGING__LOG_TO_FILE": "0"},
             "1",
             True,
             False,
         ),
         (
-            {"GDA_APP_NAME": "0", "GDA_DEBUG": "0", "GDA_LOGGING__LOG_TO_FILE": "1"},
+            {"GEN_DESK_APP_NAME": "0", "GEN_DESK_DEBUG": "0", "GEN_DESK_LOGGING__LOG_TO_FILE": "1"},
             "0",
             False,
             True,
         ),
         (
-            {"GDA_APP_NAME": "²", "GDA_DEBUG": "false", "GDA_LOGGING__LOG_TO_FILE": "true"},
+            {
+                "GEN_DESK_APP_NAME": "²",
+                "GEN_DESK_DEBUG": "false",
+                "GEN_DESK_LOGGING__LOG_TO_FILE": "true",
+            },
             "²",
             False,
             True,
@@ -215,7 +219,7 @@ def test_app_config_env_coercion_preserves_binary_strings_and_unicode_digits(
     """Verify '0'/'1' stay strings on str fields, coerce on bool fields, and '²' never crashes."""
     cfg = AppConfig.load(
         root_path=tmp_path,
-        env_vars={**env_map, "GDA_DATABASE__PASSWORD": "0"},
+        env_vars={**env_map, "GEN_DESK_DATABASE__PASSWORD": "0"},
     )
     assert cfg.app_name == expected_app_name
     assert cfg.debug is expected_debug
@@ -250,14 +254,14 @@ def test_app_config_root_path_and_environment_validation_errors(tmp_path: Path) 
 
 @pytest.mark.regression
 def test_app_config_missing_explicit_or_env_config_path_raises(tmp_path: Path) -> None:
-    """Verify missing explicit config_path or GDA_CONFIG_PATH raises ConfigParseError."""
+    """Verify missing explicit config_path or GEN_DESK_CONFIG_PATH raises ConfigParseError."""
     missing = tmp_path / "missing.toml"
     with pytest.raises(ConfigParseError) as exc_direct:
         AppConfig.load(config_path=missing)
     assert exc_direct.value.error_code == "ERR_CONFIG_FILE_NOT_FOUND"
 
     with pytest.raises(ConfigParseError) as exc_env:
-        AppConfig.load(env_vars={"GDA_CONFIG_PATH": str(missing)})
+        AppConfig.load(env_vars={"GEN_DESK_CONFIG_PATH": str(missing)})
     assert exc_env.value.error_code == "ERR_CONFIG_FILE_NOT_FOUND"
 
 
@@ -329,10 +333,10 @@ def test_app_config_for_environment_from_pyproject(tmp_path: Path) -> None:
     """Verify AppConfig.for_environment resolves DEV and PROD from pyproject.toml."""
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
-        '[tool.gda]\napp_name = "GDA Environment Suite"\n\n'
-        '[tool.gda.environments.DEV]\ndb_name = "gda_dev.db"\n'
+        '[tool.gen_desk]\napp_name = "GDA Environment Suite"\n\n'
+        '[tool.gen_desk.environments.DEV]\ndb_name = "gda_dev.db"\n'
         'db_path = "data/db/gda_dev.db"\ntimeout_seconds = 30.0\n\n'
-        '[tool.gda.environments.PROD]\ndb_name = "gda_prod.db"\n'
+        '[tool.gen_desk.environments.PROD]\ndb_name = "gda_prod.db"\n'
         'db_path = "data/db/gda_prod.db"\ntimeout_seconds = 45.0\n',
         encoding="utf-8",
     )
@@ -353,7 +357,7 @@ def test_app_config_discovers_gen_desk_config_pyproject_and_env_path(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Verify automatic discovery of gen_desk_config.toml, pyproject.toml, and GDA_CONFIG_PATH."""
+    """Verify automatic discovery of gen_desk_config.toml, pyproject.toml, and GEN_DESK_CONFIG_PATH."""
     dedicated = tmp_path / "gen_desk_config.toml"
     dedicated.write_text('app_name = "Dedicated TOML"\n', encoding="utf-8")
     assert AppConfig.load(root_path=tmp_path).app_name == "Dedicated TOML"
@@ -362,7 +366,7 @@ def test_app_config_discovers_gen_desk_config_pyproject_and_env_path(
     monkeypatch.chdir(tmp_path)
     pyproject = tmp_path / "pyproject.toml"
     pyproject.write_text(
-        '[tool.gda]\napp_name = "PyProject GDA"\n[tool.gda.logging]\nlevel = "ERROR"\n',
+        '[tool.gen_desk]\napp_name = "PyProject GDA"\n[tool.gen_desk.logging]\nlevel = "ERROR"\n',
         encoding="utf-8",
     )
     cfg_py = AppConfig.load(root_path=tmp_path)
@@ -373,7 +377,7 @@ def test_app_config_discovers_gen_desk_config_pyproject_and_env_path(
     custom_env.write_text('app_name = "Custom Env Directed"\n', encoding="utf-8")
     cfg_env = AppConfig.load(
         root_path=tmp_path,
-        env_vars={"GDA_CONFIG_PATH": str(custom_env)},
+        env_vars={"GEN_DESK_CONFIG_PATH": str(custom_env)},
     )
     assert cfg_env.app_name == "Custom Env Directed"
 
